@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My E-Commerce Store</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to Our Store</h2>
+        <p>Shop the latest products at the best prices.</p>
+    </section>
+
+    <section id="products" class="products">
+        <div class="product-card">
+            <h3>Laptop</h3>
+            <p>₹50,000</p>
+            <button onclick="addToCart('Laptop', 50000)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <h3>Smartphone</h3>
+            <p>₹25,000</p>
+            <button onclick="addToCart('Smartphone', 25000)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <h3>Headphones</h3>
+            <p>₹2,000</p>
+            <button onclick="addToCart('Headphones', 2000)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <h3>Smart Watch</h3>
+            <p>₹5,000</p>
+            <button onclick="addToCart('Smart Watch', 5000)">Add to Cart</button>
+        </div>
+    </section>
+
+    <section id="cart" class="cart">
+        <h2>Shopping Cart</h2>
+        <ul id="cart-items"></ul>
+        <h3>Total: ₹<span id="total">0</span></h3>
+        <button onclick="checkout()">Checkout</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
